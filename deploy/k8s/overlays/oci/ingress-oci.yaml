@@ -4,6 +4,10 @@ metadata:
   name: rag-ingress
 spec:
   ingressClassName: nginx
+  tls:
+    - hosts:
+        - rag.oci.example.com
+      secretName: rag-tls
   rules:
     - host: rag.oci.example.com
       http:
